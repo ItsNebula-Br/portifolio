@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isabele Quirino - Portfólio Pessoal</title>
+
+  <!-- Coloquei o CSS aqui dentro mesmo, na tag style, pra ficar tudo em um arquivo só -->
+  <style>
+    /* Quando clico num botão do menu, a página desliza até a seção em vez de pular */
+    html { scroll-behavior: smooth; }
+
+    /* Estilo geral da página. Tudo que não tiver estilo próprio segue o que está aqui */
+    body {
+      margin: 0; /* tirei a margem que o navegador coloca por padrão, pra não sobrar borda branca */
+      font-family: Arial; /* tipo de letra de toda a página */
+      background: #fffcfd; /* cor de fundo: um rosa quase branco */
+      color: #4a2535; /* cor do texto */
+    }
+
+    /* Juntei topo e rodapé na mesma regra porque os dois têm o mesmo visual */
+    header, footer {
+      background: #fcecf1; /* cor de fundo */
+      color: #9a4a67; /* cor do texto */
+      padding: 25px 15px; /* espaço de dentro: 25px em cima e embaixo, 15px dos lados */
+    }
+
+    footer { text-align: center; } /* só o rodapé tem o texto centralizado */
+
+    /* Deixa a foto e o nome lado a lado, na mesma largura dos cartões */
+    .topo {
+      display: flex; /* coloca os itens lado a lado */
+      align-items: center; /* alinha eles no meio, na altura */
+      gap: 14px; /* espaço entre a foto e o texto */
+      max-width: 760px; /* largura máxima, igual à dos cartões */
+      margin: 0 auto; /* centraliza na tela */
+    }
+
+    /* Minha foto, redonda e com a borda tracejada */
+    .foto {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%; /* 50% transforma o quadrado em círculo */
+      object-fit: cover; /* a foto preenche o círculo sem ficar esticada */
+      border: 2px dashed #ffc2da;
+    }
+
+    h1 { margin: 0; } /* tirei o espaço que o título tem em cima */
+
+    header p { margin: 4px 0; } /* só os textos do topo: espaço pequeno entre eles */
+
+    /* Menu: botões lado a lado */
+    nav {
+      display: flex;
+      flex-wrap: wrap; /* se não couber tudo, os botões descem pra outra linha */
+      gap: 10px;
+      max-width: 760px;
+      margin: 14px auto 0;
+    }
+
+    nav a {
+      background: white;
+      color: #9a4a67;
+      text-decoration: none; /* tira o sublinhado dos links */
+      padding: 8px 14px;
+      border-radius: 8px; /* cantos arredondados */
+    }
+
+    /* Coluna do meio, onde ficam todos os cartões */
+    main { max-width: 760px; margin: auto; padding: 0 15px; }
+
+    /* Cada seção vira um cartão branco com borda tracejada */
+    section {
+      background: white;
+      padding: 20px;
+      margin: 20px 0; /* espaço em cima e embaixo, pros cartões não ficarem colados */
+      border-radius: 10px;
+      border: 2px dashed #ffc2da;
+    }
+
+    h1, h2 { font-family: Georgia, serif; } /* título com outra fonte, mais "de caderno" */
+
+    h2 { color: #c9658a; } /* título das seções em rosa */
+
+    section a { color: #c9658a; } /* links dentro dos cartões, pra não ficarem azuis */
+
+    /* As caixas que abrem quando clico (Curiosidades e Preferências) */
+    details { background: #fff5f8; padding: 10px; margin: 10px 0; }
+
+    summary {
+      cursor: pointer; /* o mouse vira uma mãozinha */
+      font-weight: bold; /* negrito */
+      color: #c9658a;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Topo: foto, nome, frase e menu -->
+  <header>
+    <div class="topo">
+      <img src="img.jpeg" alt="Foto da Isabele quando criança" class="foto"> <!-- o arquivo foto.jpg precisa estar na mesma pasta -->
+      <div>
+        <h1>Isabele Quirino ♡</h1>
+        <p>Portfólio Pessoal</p>
+        <p><em>explorando opções, um passo de cada vez</em></p> <!-- em deixa a letra inclinada -->
+      </div>
+    </div>
+
+    <!-- Cada link do menu leva pra uma seção, usando o id dela depois do # -->
+    <nav>
+      <a href="#sobre-mim">Sobre mim</a>
+      <a href="#formacao">Formação</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#objetivos">Objetivos</a>
+      <a href="#interesses">Interesses</a>
+      <a href="#contato">Me contate</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- O id de cada seção tem que ser igual ao do link do menu, senão o botão não funciona -->
+    <section id="sobre-mim">
+      <h2>Sobre mim</h2>
+      <p>No dia a dia, a minha conversa é natural e tranquila. Tenho fácil convivência, boa capacidade de resolver problemas de forma prática e o hábito de ouvir música diariamente. Também costumo ouvir com atenção o que as outras pessoas falam para entender bem cada situação e ver se não estou errada.</p>
+      <p>Estudo em período integral das 7h às 17h e costumo dormir e acordar bem cedo. Valorizo uma boa liderança em projetos e estou no 1º ano do ensino médio integrado ao curso técnico em informática.</p>
+    </section>
+
+    <section id="formacao">
+      <h2>Formação</h2>
+      <p><strong>1º Ano do Ensino Médio Integrado ao Curso Técnico em Informática (em andamento)</strong></p> <!-- strong = negrito -->
+      <p>EEEP Professora Elsa Maria Porto Costa Lima</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <p>Estou no início do aprendizado e monto páginas simples aplicando:</p>
+      <ul> <!-- lista com bolinhas -->
+        <li><abbr title="Hypertext Markup Language">HTML</abbr> básico</li> <!-- abbr mostra o nome completo quando passo o mouse em cima -->
+        <li><abbr title="Cascading Style Sheets">CSS</abbr> básico</li>
+      </ul>
+    </section>
+
+    <section id="objetivos">
+      <h2>Objetivos</h2>
+      <p>Quero prestar o concurso dos bombeiros militares e aproveitar o curso técnico em informática para desenvolver projetos durante o caminho.</p>
+      <p>No curto e médio prazo, quero organizar melhor o que venho construindo nos estudos e transformar o que aprendo em projetos simples e funcionais, um passo de cada vez.</p>
+    </section>
+
+    <section id="interesses">
+      <h2>Interesses</h2>
+
+      <h3>Músicas e artistas</h3> <!-- h3 é um subtítulo, menor que o h2 -->
+      <p>Gosto de ouvir músicas variadas no dia a dia — com um carinho especial pela voz e pelas letras do Fagner. Ter uma boa faixa por perto deixa a rotina mais leve, até quando o dia tenta testar a paciência.</p>
+
+      <h3>Leituras</h3>
+      <p>Passo boa parte do meu dia lendo novels, histórias em quadrinhos e manhwas, principalmente de ação, comédia, aventura e slice of life (e às vezes me rendo a romances). É impressionante como o tempo some quando a leitura é boa.</p>
+
+      <h3>Filmes, séries e animes</h3>
+      <p>Também curto filmes, séries e animes com ritmo, humor e histórias fora do comum. Nada como uma boa dose de ironia para lidar com situações que já começam complicadas.</p>
+
+      <h3>Crochê e pausas do dia</h3>
+      <p>Entre um ponto de crochê e uma pausa merecida, dá para deixar a cabeça mais leve sem precisar de muita complicação.</p>
+
+      <!-- Caixas que abrem e fecham ao clicar. O summary é o título, e o resto só aparece quando abre -->
+      <details>
+        <summary>Curiosidades rápidas</summary>
+        <p>Eu gosto de anime e de praia, não necessariamente nessa ordem e nem ao mesmo tempo (ainda). Meu cantor favorito é o Fagner. Também consigo passar horas lendo e esquecer completamente das minhas obrigações. Tenho o hábito de começar um interesse com muito entusiasmo e largar no meio, mas eu prefiro chamar de "explorar opções".</p>
+      </details>
+
+      <details>
+        <summary>Preferências</summary>
+        <p>Minha lista de coisas pra assistir cresce mais rápido do que eu consigo assistir, e eu já aceitei isso. Tem de tudo: dragões, monstros, humor sem noção e uns animes que me fazem pensar mais do que eu queria. Se a história tiver um personagem sarcástico, já ganhou meu respeito. E uma segunda maratona? Arrested Development, que é a minha favorita, ganharia sem pensar duas vezes, mas ela não está sozinha: muita série por aí também ganharia.</p>
+      </details>
+    </section>
+
+    <section id="contato">
+      <h2>Me contate</h2>
+      <p>Vamos conversar. Se você precisar entrar em contato comigo por qualquer motivo, meus links estão ao lado.</p>
+      <p>Precisa entrar em contato comigo:</p>
+      <ul>
+        <li>E-mail: <a href="mailto:isabelequirino19@gmail.com">isabelequirino19@gmail.com</a></li> <!-- mailto: abre o programa de e-mail -->
+        <li><a href="links.html">Acessar página de links</a></li> <!-- leva pra minha outra página -->
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Isabele Quirino ♡</p>
+  </footer>
+
+</body>
+</html>

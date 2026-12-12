@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Links — Isabele Quirino</title>
+
+  <!-- O CSS desta página também fica aqui dentro. Quase tudo é igual ao do portfólio, pra manter o mesmo visual -->
+  <style>
+    body { margin: 0; font-family: Arial; background: #fffcfd; color: #4a2535; } /* igual ao portfólio */
+
+    header, footer { background: #fcecf1; color: #9a4a67; padding: 25px 15px; } /* igual ao portfólio */
+
+    footer { text-align: center; }
+
+    /* Foto e nome lado a lado. A diferença é que aqui a coluna é mais estreita (500px) porque tem menos conteúdo */
+    .topo { display: flex; align-items: center; gap: 14px; max-width: 500px; margin: 0 auto; }
+
+    .foto { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 2px dashed #ffc2da; } /* mesma foto */
+
+    h1 { margin: 0; }
+
+    header p { margin: 4px 0; }
+
+    h1, h2 { font-family: Georgia, serif; }
+
+    h2 { color: #c9658a; }
+
+    main { max-width: 500px; margin: 20px auto; padding: 0 15px; }
+
+    /* O cartão branco onde ficam os links */
+    .cartao { background: white; padding: 20px; border-radius: 10px; border: 2px dashed #ffc2da; }
+
+    /* Cada link vira um botão comprido, um embaixo do outro */
+    .cartao a {
+      display: block; /* faz o link ocupar a linha toda, em vez de ficar do lado de outro */
+      background: #fcecf1;
+      color: #9a4a67;
+      text-decoration: none;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="topo">
+      <img src="foto.jpg" alt="Foto da Isabele" class="foto">
+      <div>
+        <h1>Isabele Quirino ♡</h1>
+        <p>Página de Links</p>
+        <p><em>explorando opções, um passo de cada vez</em></p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- div é só uma caixa pra agrupar o conteúdo, e a classe "cartao" liga ela ao estilo lá de cima -->
+    <div class="cartao">
+      <h2>Onde me encontrar</h2>
+      <p>Reuni aqui os links principais para contato e acompanhamento.</p>
+      <a href="mailto:isabelequirino19@gmail.com">E-mail: isabelequirino19@gmail.com</a>
+      <a href="https://www.instagram.com/issabele_q.s" target="_blank">Instagram: @issabele_q.s</a> <!-- target="_blank" abre em outra aba -->
+      <a href="https://github.com/ItsNebula-Br" target="_blank">GitHub: ItsNebula-Br</a>
+      <a href="index.html">← Voltar para a página principal</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Isabele Quirino ♡</p>
+  </footer>
+
+</body>
+</html>
